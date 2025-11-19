@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.hortina.management.ui.controllers.UsuarioController"> <!-- revisar estas referencias -->
+    <top>
+        <ToolBar>
+            <Label text="Gestión de Usuarios"/>
+            <Separator/>
+            <Button fx:id="btnAdd" text="Añadir"/>
+            <Button fx:id="btnEdit" text="Editar"/>
+            <Button fx:id="btnDelete" text="Borrar"/>
+            <Separator/>
+            <Button fx:id="btnExport" text="Exportar CSV"/>
+        </ToolBar>
+    </top>
+
+    <center>
+        <TableView fx:id="tableUsuarios" prefWidth="600" prefHeight="400">
+            <columns>
+                <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+                <TableColumn fx:id="colNombre" text="Nombre" prefWidth="260"/>
+                <TableColumn fx:id="colEmail" text="Email" prefWidth="260"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+</BorderPane>
